@@ -8,4 +8,4 @@
 [こちら](Results)
 
 [こちらのリンクから遊べます]
-(https://あなたのユーザ名.github.io/assessment/assessment.html)
+(https://meisakuran.github.io/assessment/assessment.html)
